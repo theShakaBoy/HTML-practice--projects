@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>John Doe</h1><br>
+<img></img><br>
+<h4>Hello! I'm John, a web development enthusiast. I love building websites, writing blogs, and learning new technologies.</h4><br>
+<h2>My Hobbies</h2>
+<ul>
+<li>Coding</li>
+<li>Photography</li>
+<li>Traveling</li>
+<h2>Connect with me</h2>
+<a href="https://x.com">Twitter</a>
+<a href="https://in.linkedin.com">LinkedIn<\a>
+<a href="https://github.com">Github</a>
+</body>
+</html>
